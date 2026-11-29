@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anthonette Dasalla | Front-End Developer & CS Student</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="midnight">
+
+    <!-- Top Navigation & Background Customizer -->
+    <nav class="navbar">
+        <a href="#home" class="logo">Nette<span>.dev</span></a>
+        
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Audience Background Customizer -->
+        <div class="theme-switcher" title="Customize Background">
+            <span>Theme:</span>
+            <button class="theme-btn active" data-theme="black" style="background: #000000; border: 1px solid #333333;" aria-label="Black Theme"></button>
+            <button class="theme-btn" data-theme="midnight" style="background: #0f172a;" aria-label="Midnight Theme"></button>
+            <button class="theme-btn" data-theme="ocean" style="background: linear-gradient(135deg, #0f2027, #2c5364);" aria-label="Ocean Theme"></button>
+            <button class="theme-btn" data-theme="aurora" style="background: linear-gradient(135deg, #1e1b4b, #4c1d95);" aria-label="Aurora Theme"></button>
+            <button class="theme-btn" data-theme="light" style="background: #f8fafc; border: 1px solid #cbd5e1;" aria-label="Light Theme"></button>
+        </div>
+    </nav>
+
+    <main class="main-wrapper">
+        <!-- Home Section (Audience-Focused) -->
+        <section id="home" class="container home animated">
+            <div class="home-details">
+                <span class="badge">Available for Collaborations & Internships</span>
+                <h1>Hi, Welcome to My Portfolio</h1>
+                <h2>Feel free to Explore!</h2>
+                <p>This portfolio showcases my journey as a Computer Science student and creative developer—bringing together responsive web design, object-oriented programming projects, and original artwork in one place.</p>
+                
+                <div class="download-social">
+                    <a href="assets/Anthonette-Dasalla-CV.pdf" download class="btn">Download CV</a>
+                    <a href="#projects" class="btn btn-outline">View My Work</a>
+                    <div class="social-icons">
+                        <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+                        <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+                        <a href="https://www.facebook.com/share/1Ez8qWiUfe" target="_blank" aria-label="Messenger"><i class="ri-messenger-line"></i></a>
+                        <a href="https://wa.me/639120652878" target="_blank" aria-label="WhatsApp"><i class="ri-whatsapp-fill"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="home-img">
+                <div class="img-box">
+                    <!-- Put IDpic.png inside an "images" folder next to index.html -->
+                    <img src="c:\Users\NEC\Downloads\anya.webp">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="container about animated">
+            <h3 class="section-title">About Me</h3>
+            <div class="about-grid">
+                <!-- Your Portrait Photo -->
+                <div class="about-img">
+                    <div class="img-box">
+                        <img src="c:\Users\NEC\Pictures\Saved Pictures\IDpic.png" alt="Anthonette Dasalla">
+                    </div>
+                </div>
+
+                <!-- Personal Introduction & Skills -->
+                <div class="about-bio">
+                    <h4>Hi, I'm Anthonette Dasalla</h4>
+                    <p>I am a second-year <strong>BS Computer Science student at Catanduanes State University</strong> with a passion for front-end web development, object-oriented programming, and visual art.</p>
+                    <p>My goal is to bridge clean visual design with reliable logic—creating interfaces that feel intuitive to every visitor. Outside of coding in C++ and Java, I express my creativity through traditional and digital drawing.</p>
+                
+                <div class="about-info-card">
+                    <p><strong>Address: <a href="https://maps.app.goo.gl/TVVzrk4DAjZZtDcy8" target="_blank" class="location-link">
+                        Bagong Sirang, San Andres, Catanduanes <i class="ri-arrow-right-up-line"></i>
+                    </a> </strong></p>
+                    <p><strong>Education:</strong> BS Computer Science (2nd Year)</p>
+                    <p><strong>Focus:</strong> Front-End Web Design, OOP & Illustration</p>
+                        <div class="skills-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Java</span>
+                            <span>C++</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Drawings Gallery Section -->
+
+        <section id="skills" class="container drawings animated">
+            <h3 class="section-title">My Special Skill</h3>
+            <div class="skills-tags">
+                <span>Drawing</span>
+            </div>
+
+            <div class="drawings-carousel">
+                <!-- Left Arrow -->
+                <button class="drawings-arrow drawings-arrow-prev" aria-label="Previous drawing">
+                    <i class="ri-arrow-left-s-line"></i>
+                </button>
+
+                <!-- Horizontal Sliding Track -->
+                <div class="drawings-track" id="drawingsTrack">
+                    <div class="drawings-slide-item">
+                        <img src="c:\Users\NEC\Downloads\85774502-0bad-4327-bd6f-8a9c7e7fc4c7.jpeg" alt="Drawing 1">
+                    </div>
+                    <div class="drawings-slide-item">
+                        <img src="c:\Users\NEC\Downloads\3372ed4a-c761-4abf-8c4a-0f5d4183b022.jpeg" alt="Drawing 2">
+                    </div>
+                    <div class="drawings-slide-item">
+                        <img src="c:\Users\NEC\Downloads\1e4f075b-6494-492b-aebe-9f88b10909e7.jpeg" alt="Drawing 3">
+                    </div>
+                    <div class="drawings-slide-item">
+                        <img src="c:\Users\NEC\Downloads\6bb414d7-f66a-4f39-adc0-a15481b6c221.jpeg" alt="Drawing 4">
+                    </div>
+                    <div class="drawings-slide-item">
+                        <img src="c:\Users\NEC\Downloads\191eadf3-504f-403f-9ec7-9da1c15557cb.jpeg" alt="Drawing 5">
+                    </div>
+                    <div class="drawings-slide-item">
+                        <img src="c:\Users\NEC\Downloads\d3f8ee6c-f2cd-493b-b32e-5031d1260e0c.jpeg" alt="Drawing 6">
+                    </div>
+                    <div class="drawings-slide-item">
+                        <img src="c:\Users\NEC\Downloads\bc948d1d-9018-464d-8285-ac70e8237bcd.jpeg" alt="Drawing 7">
+                    </div>
+                    <div class="drawings-slide-item">
+                        <img src="c:\Users\NEC\Downloads\8c7019eb-7930-4cc7-bd9f-0049d70b9269.jpeg" alt="Drawing 8">
+                    </div>
+                    <div class="drawings-slide-item">
+                        <img src="c:\Users\NEC\Downloads\9ec86245-a017-4721-afb7-70b35d892f57.jpeg" alt="Drawing 9">
+                    </div>
+                </div>
+
+                <!-- Right Arrow -->
+                <button class="drawings-arrow drawings-arrow-next" aria-label="Next drawing">
+                    <i class="ri-arrow-right-s-line"></i>
+                </button>
+            </div>
+
+            <!-- Instagram-style Indicator Dots -->
+            <div class="drawings-dots" id="drawingsDots"></div>
+        </section>
+        <!-- Projects Section -->
+        <section id="projects" class="container projects animated">
+            <h3 class="section-title">Featured Projects</h3>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-tag">CS221 Project</div>
+                    <h4>Java ATM Banking System</h4>
+                    <p>An object-oriented banking simulation built using Java packages, encapsulation, interfaces, and abstract classes for secure account transactions.</p>
+                    <div class="project-tech">
+                        <span>Java</span>
+                        <span>OOP</span>
+                    </div>
+                    <!-- Upload your ATM folder to GitHub and paste the URL here -->
+                    <a href="c:\OOP\ATM\src\ui\Main.java" target="_blank" class="project-link">
+                        View Source Code <i class="ri-arrow-right-up-line"></i>
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-tag">CC103 Project</div>
+                    <h4>Algorithmic Problem Solving</h4>
+                    <p>A collection of data structure and algorithm implementations—covering stacks, queues, and linked lists—solved in C++ and Java.</p>
+                    <div class="project-tech">
+                        <span>C++</span>
+                        <span>Java</span>
+                        <span>Data Structures</span>
+                    </div>
+                    <a href="https://www.hackerrank.com/profile/anthonetteddasa1" target="_blank" class="project-link">
+                        Explore HackerRank Profile <i class="ri-arrow-right-up-line"></i>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="container contacts animated">
+            <h3 class="section-title">Let's Connect</h3>
+            <p class="contact-subtitle">Have a project in mind, feedback on my work, or want to collaborate? Reach out through any channel below.</p>
+            
+            <div class="contacts-grid">
+                <a href="mailto:anthonetteddasalla@gmail.com" class="contact-card">
+                    <i class="ri-mail-send-line"></i>
+                    <span>anthonetteddasalla@gmail.com</span>
+                </a>
+                <a href="tel:+639120652878" class="contact-card">
+                    <i class="ri-phone-line"></i>
+                    <span>0912 065 2878</span>
+                </a>
+                <a href="https://www.facebook.com/share/1Ez8qWiUfe" target="_blank" class="contact-card">
+                    <i class="ri-messenger-line"></i>
+                    <span>Message on Messenger</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Background Customizer Script -->
+    <script>
+        const themeButtons = document.querySelectorAll('.theme-btn');
+        const body = document.body;
+
+        // Load saved visitor preference
+        const savedTheme = localStorage.getItem('portfolio-theme');
+        if (savedTheme) {
+            body.setAttribute('data-theme', savedTheme);
+            themeButtons.forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.theme === savedTheme);
+            });
+        }
+
+        // Switch theme on click
+        themeButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const selectedTheme = btn.dataset.theme;
+                body.setAttribute('data-theme', selectedTheme);
+                localStorage.setItem('portfolio-theme', selectedTheme);
+
+                themeButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
